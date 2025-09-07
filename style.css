@@ -9,20 +9,23 @@ input, button {
     font-size: 16px;
 }
 
+button {
+    background-color: bisque;
+    cursor: pointer;
+}
+
 ul {
     list-style: none;
     padding: 0;
+    margin-top: 20px;
 }
 
 li {
     padding: 5px 0;
 }
 
-button{
-    cursor: pointer;
-}
-
-li button{
+li button {
     padding: 5px 8px;
     font-size: 14px;
+    margin-left: 10px;
 }

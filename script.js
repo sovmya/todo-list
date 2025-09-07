@@ -3,7 +3,7 @@ const taskInput = document.getElementById("taskInput");
 const taskList = document.getElementById("taskList");
 
 addBtn.addEventListener("click", () => {
-    const taskText = taskInput.value;
+    const taskText = taskInput.value.trim();
     if (taskText === "") return;
 
     // Create list item
@@ -12,12 +12,17 @@ addBtn.addEventListener("click", () => {
     // Add task text
     const span = document.createElement("span");
     span.textContent = taskText;
+
+    // Toggle done on click
+    span.addEventListener("click", () => {
+        span.style.textDecoration = span.style.textDecoration === "line-through" ? "none" : "line-through";
+    });
+
     li.appendChild(span);
 
     // Add delete button
     const deleteBtn = document.createElement("button");
     deleteBtn.textContent = "Delete";
-    deleteBtn.style.marginLeft = "10px";
     deleteBtn.addEventListener("click", () => {
         taskList.removeChild(li);
     });
@@ -29,6 +34,3 @@ addBtn.addEventListener("click", () => {
     // Clear input
     taskInput.value = "";
 });
-span.addEventListener("click", ( => {
-    span.style.textDecoration = span.style.textDecoration === "line-through" ? "none" : "line-through";
-    }));
