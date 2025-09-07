@@ -17,3 +17,12 @@ ul {
 li {
     padding: 5px 0;
 }
+
+button{
+    cursor: pointer;
+}
+
+li button{
+    padding: 5px 8px;
+    font-size: 14px;
+}
